@@ -4,7 +4,7 @@ Welcome to the EmployeeWellnessProject wiki!
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
   - [Schedule of Standing Meetings](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Schedule-of-Meetings)
   - [Contact Information and Team Roles](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Contact-and-Team-Roles)
-  - Team Rules
+  - [Team Rules](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Team-Rules)
   - Link to Journal of Meetings and Decisions
   - Related Links
 
