@@ -6,7 +6,7 @@ Welcome to the EmployeeWellnessProject wiki!
   - [Contact Information and Team Roles](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Contact-and-Team-Roles)
   - [Team Rules](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Team-Rules)
   - [Link to Journal of Meetings and Decisions](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Journal)
-  - Related Links
+  - [Related Links](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Related-Links)
 
 **Requirements Deliverables**
   - Project Concept
