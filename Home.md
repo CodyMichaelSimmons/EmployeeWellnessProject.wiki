@@ -1,7 +1,7 @@
 Welcome to the EmployeeWellnessProject wiki!
 
 **General Materials**
-  - Project Introduction, including Tweet
+  - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
   - Schedule of Standing Meetings
   - Contact Information and Team Roles
   - Team Rules
