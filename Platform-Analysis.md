@@ -44,3 +44,11 @@ Cons: Very little control over what we can deploy, difficult for development
 ## Chosen Option:
 ### Heroku
 We have chosen to use Heroku as our deployment platform due to its utility in development and our team's familiarity with it. The other options did not provide enough incentive for us to use them especially when we would not be using the many options and services AWS and Google Cloud offer.
+
+# Server Selection:
+## Heroku
+Heroku natively hosts the project straight from the github repository. Because we are using Heroku for development, we will be using it for our servers.
+
+# Development Environment:
+## VS Code:
+Most everyone is familiar with VS Code
