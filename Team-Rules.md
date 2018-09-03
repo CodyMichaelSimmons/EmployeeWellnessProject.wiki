@@ -2,4 +2,4 @@
 
 ### Coding Practices
 
-Linters: [NodeJS](https://marketplace.visualstudio.com/items?itemName=waderyan.nodejs-extension-pack)
+Linters: [NodeJS](https://marketplace.visualstudio.com/items?itemName=waderyan.nodejs-extension-pack), [Pug](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-pugbeautify)
