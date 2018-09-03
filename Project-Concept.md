@@ -1,1 +1,3 @@
-TBD
+The Employee Wellness Music Project is a project aimed at decreasing sedentary behavior in a fun and non-obstructive manner. The premises of the project is to utilize upbeat, positive music to influence people who normally work in a sedentary environment to get up and move around regularly. Music will be played on a set timer from a database of curated selections. 
+
+The EWMP is designed to be easily distributable and accessible. It will be deployed via web app and will offer the ability to mute, give feedback, and various other utilities. The project will be developed alongside Gabriel Zieff's study on sedentary behavior.
