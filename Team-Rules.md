@@ -14,3 +14,7 @@ Below is the suggested Visual Studio Code settings.json file for using the above
     "sasslint.run": "onSave"
 }
 ```
+
+**Repository**
+
+All new branches should be branched off of the `develop` branch. After significant changes have occurred, the `develop` branch can be merged into `master`. `develop` should at no point be deleted. When testing, `develop` or anything branched off of it can be deployed to staging. Only after code runs properly on staging and it passes all written tests should it be merged onto `master`.
