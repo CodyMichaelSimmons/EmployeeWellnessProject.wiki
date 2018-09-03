@@ -1,4 +1,11 @@
 ### Team Behavior
+-If you are going to be late to a meeting of any sort, please post it in the discord. If you are 10 minutes late without any warning, we're just gonna start without you.
+
+-Check the discord regularly, as it'll be our primary form of communication and questions will be posed in there.
+
+-When you ask a question, do specify when an answer is needed and what you'll do if no answer is received if possible. If you need an answer within the hour, you may use the @everyone ping, otherwise please don't as that's just obnoxious.
+
+-If you think you're gonna miss a deadline, try to tell us about two days in advance.
 
 ### Coding Practices
 We will be using linters to enforce a common coding style. These should be run prior to any commits but they will be run at the end of every sprint to cover edge cases.
