@@ -1,1 +1,1 @@
-TBD
+[i make journal](https://docs.google.com/document/d/18snTNkGY955SOXusYO5TEFTuLBf6LAN2LwFbid-y7sc/edit?usp=sharing)
