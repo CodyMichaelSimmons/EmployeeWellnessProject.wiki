@@ -1,0 +1,1 @@
+The site is gonna be hosted on Heroku. Google doesn't work with google and we don't want to mess with that.
