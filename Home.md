@@ -10,10 +10,10 @@ Welcome to the EmployeeWellnessProject wiki!
 
 **Requirements Deliverables**
   - [Project Concept](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Project-Concept)
-  - User Stories
-  - Personas
-  - Platform Analysis and Selection
-  - Prototype
+  - [User Stories](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/User-Stories)
+  - [Personas](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Personas)
+  - [Platform Analysis and Selection](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Platform-Analysis)
+  - [Prototype](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Prototype)
 
 **Sprint Deliverables**
   - Functional Specification
