@@ -1,1 +1,1 @@
-"It would be nice to access it from any computer. If possible we can distribute it to the other buildings as well."
+"This would be used for a research project. The application would play music as regular time. It would be nice to access it from any computer. If possible we can distribute it to the other buildings as well. "
