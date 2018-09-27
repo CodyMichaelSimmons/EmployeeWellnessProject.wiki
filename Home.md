@@ -14,7 +14,7 @@ Welcome to the EmployeeWellnessProject wiki!
   - [Personas](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Personas)
   - [Platform Analysis and Selection](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Platform-Analysis)
   - [Prototype](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Prototype)
-  - Functional Spec
+  - [Functional Spec](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Functional-Spec)
   - [Requirements](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Requirements)
 
 **Sprint Deliverables**
