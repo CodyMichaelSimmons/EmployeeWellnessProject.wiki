@@ -9,7 +9,7 @@
 
 # Secondary Goals
 * Admin view for Gabriel
-* Slider for the timer for admin's
+* Slider or text box for the timer for admin's
 * Android support
 * Operation suspension (i.e. don't play during these hours)
 * Show name of the song and current progress (maybe show time 'til next song? noting this since it hasn't been discussed)
