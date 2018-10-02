@@ -3,7 +3,7 @@
 * Playing mp3's
 * Pausing mp3's
 * Hardcoded timer
-* Website can be loaded on most browsers
+* Website can be loaded on major browsers within reason
 * Basic UI, simple, clean, _dark_ theme
 * Volume control (don't make them just use audio mixer)
 
