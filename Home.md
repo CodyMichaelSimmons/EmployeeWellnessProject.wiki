@@ -14,11 +14,10 @@ Welcome to the EmployeeWellnessProject wiki!
   - [Personas](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Personas)
   - [Platform Analysis and Selection](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Platform-Analysis)
   - [Prototype](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Prototype)
-  - [Use Cases](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Use-Cases)
-  - [Requirements](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Requirements)
 
 **Sprint Deliverables**
-  - Functional Specification
+  - [Use Cases](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Use-Cases)
+  - [Requirements](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Requirements)
   - Design Doc, which includes the architecture diagram
   - Test Plan
   - User Manual
