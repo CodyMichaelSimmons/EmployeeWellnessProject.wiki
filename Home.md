@@ -5,7 +5,7 @@ Welcome to the EmployeeWellnessProject wiki!
   - [Schedule of Standing Meetings](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Schedule-of-Meetings)
   - [Contact Information and Team Roles](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Contact-and-Team-Roles)
   - [Team Rules](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Team-Rules)
-  - [Link to Journal of Meetings and Decisions](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Journal)
+  - [Link to Journal of Meetings and Decisions](https://docs.google.com/document/d/18snTNkGY955SOXusYO5TEFTuLBf6LAN2LwFbid-y7sc/edit?usp=sharing)
   - [Related Links](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Related-Links)
 
 **Requirements Deliverables**
@@ -18,7 +18,7 @@ Welcome to the EmployeeWellnessProject wiki!
 **Sprint Deliverables**
   - [Use Cases](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Use-Cases)
   - [Requirements](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Requirements)
-  - Design Doc, which includes the architecture diagram
+  - [Design Doc](https://docs.google.com/document/d/1jJR1xf1iIsuGUmaKq64psDSCG-UvI10dV-ri_6-DH-U/edit?usp=sharing)
   - Test Plan
   - User Manual
   - Version-controlled Repository
