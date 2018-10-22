@@ -3,7 +3,7 @@
 * Playing mp3's **(sprint 1)**
 * Pausing mp3's **(sprint 1)**
 * Hardcoded timer **(sprint 2)**
-* Looping **sprint 2)**
+* Looping **(sprint 2)**
 * Website can be loaded on major browsers within reason **(sprint 1)**
 * Basic UI, simple, clean, _dark_ theme **(sprint 1)**
 * Volume control (don't make them just use audio mixer) **(sprint 1)**
