@@ -1,5 +1,6 @@
 ### Related Links
 
-[Employee Wellness Project Website](https://emwp.herokuapp.com/)
+[OfficeBeatz](http://officebeatz.net/)
+[Beta branch](http://beta.officebeatz.net/)
 
 [Repository](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject)
