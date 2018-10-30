@@ -10,7 +10,7 @@
 
 # Secondary Goals
 * Admin view for Gabriel
-* Timer settings for users
+* Timer settings for users **(sprint 2)**
 * Android support **(sprint 1)**
 * Operation suspension (i.e. don't play during these hours)
 * Show name of the song and current progress (maybe show time 'til next song? noting this since it hasn't been discussed)
