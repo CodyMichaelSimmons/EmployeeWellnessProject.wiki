@@ -19,7 +19,7 @@ Welcome to the EmployeeWellnessProject wiki!
   - [Use Cases](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Use-Cases)
   - [Requirements](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Requirements)
   - [Design Doc](https://docs.google.com/document/d/1jJR1xf1iIsuGUmaKq64psDSCG-UvI10dV-ri_6-DH-U/edit?usp=sharing)
-  - Test Plan
+  - [Test Plan](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Test-Plan)
   - [User Manual](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/User-Manual)
   - [Version-controlled Repository](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject)
   - Executable Code and Instructions
