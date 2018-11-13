@@ -1,4 +1,6 @@
-Welcome to the EmployeeWellnessProject wiki!
+Welcome to the OfficeBeatZ wiki!
+http://beta.officebeatz.net/
+
 
 **General Materials**
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
