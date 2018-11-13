@@ -1,1 +1,1 @@
-Users load up the web page, and hit play. That's really all they should have to do at current.
+Users load up the web page, maybe change the interval, and hit play. They can pause (next song will still be played when its time comes) or mute the music using the header.
