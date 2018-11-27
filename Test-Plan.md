@@ -1,7 +1,7 @@
 **Browsers**
 * Firefox (Windows)
 * Chrome (Windows/Android)
-* Safari (maybe iOS)
+* ~~Safari (maybe iOS)~~
 
 **Test Cases**
 Testing the routes and views using Jasmine.
