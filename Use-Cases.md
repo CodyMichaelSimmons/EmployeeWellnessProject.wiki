@@ -1,5 +1,4 @@
 # Common User
-The office workers who volunteered for this experiment. Upon loading up the website, songs should play periodically, they'll adjust volume and timer to their liking, add their own songs, data will be collected about their activity while songs are and aren't playing (not directly associated with any particular person or account however).
-
+The office workers who volunteered for this experiment. Upon loading up the website, songs should play periodically, they'll adjust volume and timer to their liking, skip songs they don't like, and can filter out songs based on genre and year.
 # Admin
 Just Gabriel. He'll be able to see data gathered about user activity.
