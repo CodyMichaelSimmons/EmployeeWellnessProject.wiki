@@ -4,7 +4,7 @@
 * Pausing mp3's **(sprint 1)**
 * Hardcoded timer **(sprint 2)**
 * Looping **(sprint 2)**
-* Website can be loaded on major browsers within reason **(sprint 1)** (Works on Chrome, Firefox, Edge, chrome on Android, and safari (not on mobile))
+* Website can be loaded on major browsers within reason **(sprint 1)** (Works on Chrome (mobile too!), Firefox, Edge)
 * Basic UI, simple, clean, _dark_ theme **(sprint 1)**
 * Volume control (don't make them just use audio mixer) **(sprint 1, lost in sprint 2, back in sprint 3)**
 
