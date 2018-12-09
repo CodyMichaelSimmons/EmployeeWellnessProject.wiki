@@ -25,4 +25,3 @@ http://beta.officebeatz.net/
   - [Test Plan](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Test-Plan)
   - [User Manual](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/User-Manual)
   - [Version-controlled Repository](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject)
-  - Executable Code and Instructions
