@@ -11,7 +11,7 @@
 # Secondary Goals
 * Timer settings for users **(sprint 2)**
 * Android support **(sprint 1)**
-* Show name of the song and current progress **(sprint 4)**
+* Show name of the song and artist **(sprint 4)**
 * Genre and Year filtering **(sprint 4)**
 
 # Stretch Goals
@@ -22,3 +22,4 @@
 * Check for other sounds playing
 * a name **(sprint 1)**
 * Allow users to queue up their own music using dropbox subfolders.
+* Light theme
