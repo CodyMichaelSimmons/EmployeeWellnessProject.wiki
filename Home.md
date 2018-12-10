@@ -5,6 +5,12 @@ http://beta.officebeatz.net/
 **FINAL DELIVERABLE**
 - [Functional Spec](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Functional-Spec)
 - [Design Document](https://docs.google.com/document/d/1jJR1xf1iIsuGUmaKq64psDSCG-UvI10dV-ri_6-DH-U/edit?usp=sharing)
+- [User Manual](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/User-Manual)
+- Administrator Manual - We emailed Gabe with the appropriate information required to access the code, deploy, etc. as it contained login information and other details.
+- [Test Plan](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Test-Plan)
+- [Link to Repository](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject)
+- [Link to the Deployed Application](http://officebeatz.net/)
+- [Video of the Working System]()
 
 **General Materials**
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
