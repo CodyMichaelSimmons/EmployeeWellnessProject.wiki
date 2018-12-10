@@ -30,3 +30,9 @@ Just Gabriel. He'll be able to update the dropbox, but no special permissions th
 * a name **(sprint 1)**
 * Allow users to queue up their own music using dropbox subfolders.
 * Light theme
+
+# Interfaces
+### Website
+Most of the interactions will take place on the website where the user will use the GUI.
+### Dropbox
+Changes to the songs being used take place using Dropboxes own GUI.
