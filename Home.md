@@ -1,6 +1,6 @@
 Welcome to the OfficeBeatZ wiki!
 
-http://beta.officebeatz.net/
+http://officebeatz.net/
 
 **FINAL DELIVERABLE**
 - [Functional Spec](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Functional-Spec)
