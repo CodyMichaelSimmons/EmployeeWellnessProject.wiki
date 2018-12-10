@@ -2,6 +2,8 @@ Welcome to the OfficeBeatZ wiki!
 
 http://beta.officebeatz.net/
 
+**FINAL DELIVERABLE**
+- [Functional Spec]()
 
 **General Materials**
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
