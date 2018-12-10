@@ -4,6 +4,7 @@ http://beta.officebeatz.net/
 
 **FINAL DELIVERABLE**
 - [Functional Spec](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Functional-Spec)
+- [Design Document](https://docs.google.com/document/d/1jJR1xf1iIsuGUmaKq64psDSCG-UvI10dV-ri_6-DH-U/edit?usp=sharing)
 
 **General Materials**
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
