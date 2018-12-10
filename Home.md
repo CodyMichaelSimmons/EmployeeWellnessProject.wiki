@@ -10,7 +10,7 @@ http://officebeatz.net/
 - [Test Plan](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Test-Plan)
 - [Link to Repository](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject)
 - [Link to the Deployed Application](http://officebeatz.net/)
-- [Video of the Working System]()
+- [Video of the Working System](https://drive.google.com/file/d/1UzbAmZzoaUQpVwkMTMsy7QqzzH68zUKt/view)
 
 **General Materials**
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
