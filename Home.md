@@ -3,7 +3,7 @@ Welcome to the OfficeBeatZ wiki!
 http://beta.officebeatz.net/
 
 **FINAL DELIVERABLE**
-- [Functional Spec]()
+- [Functional Spec](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Functional-Spec)
 
 **General Materials**
   - [Project Introduction, including Tweet](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Product-Introduction)
