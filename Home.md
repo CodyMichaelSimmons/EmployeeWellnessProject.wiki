@@ -9,6 +9,7 @@ http://beta.officebeatz.net/
   - [Contact Information and Team Roles](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Contact-and-Team-Roles)
   - [Team Rules](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Team-Rules)
   - [Link to Journal of Meetings and Decisions](https://docs.google.com/document/d/18snTNkGY955SOXusYO5TEFTuLBf6LAN2LwFbid-y7sc/edit?usp=sharing)
+  - [Video Guide](https://drive.google.com/file/d/1UzbAmZzoaUQpVwkMTMsy7QqzzH68zUKt/view?usp=sharing)
   - [Related Links](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Related-Links)
 
 **Requirements Deliverables**
