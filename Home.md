@@ -1,6 +1,6 @@
 Welcome to the OfficeBeatZ wiki!
 
-http://officebeatz.net/
+https://emwp.herokuapp.com/
 
 **FINAL DELIVERABLE**
 - [Functional Spec](https://github.com/CodyMichaelSimmons/EmployeeWellnessProject/wiki/Functional-Spec)
